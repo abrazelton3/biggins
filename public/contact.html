@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — Amelie Brazelton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pages.css" />
+<link rel="stylesheet" href="stamps.css" />
+<link rel="stylesheet" href="theme-card.css" />
+<link rel="stylesheet" href="theme-site.css" />
+<style>
+  /* ── Contact-specific layout (scoped) ──────────────────── */
+  .contact-hero {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    gap: 64px;
+    align-items: center;
+    padding: 36px 0 44px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .contact-hero .eyebrow {
+    display: flex; align-items: center; gap: 14px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 22px;
+  }
+  .contact-hero .eyebrow::before {
+    content: ""; width: 32px; height: 1px; background: var(--ink); display: inline-block;
+  }
+  .contact-hero h1 {
+    font-family: "Newsreader", serif; font-weight: 400;
+    font-size: clamp(44px, 6.4vw, 78px); line-height: 1.0;
+    letter-spacing: -0.02em; margin: 0;
+  }
+  .contact-hero h1 em { font-style: italic; font-weight: 300; color: var(--ochre-deep); }
+  .contact-hero .pitch {
+    font-family: "Newsreader", serif; font-size: 20px; line-height: 1.55;
+    color: var(--muted); max-width: 42ch; margin: 22px 0 0;
+  }
+  .contact-portrait {
+    margin: 0;
+    aspect-ratio: 4 / 5;
+    background: var(--paper-deep);
+    border: 1px solid var(--rule);
+    background-size: cover; background-position: center top;
+    filter: saturate(0.96);
+  }
+
+  /* Social buttons (in hero) */
+  .contact-actions {
+    display: flex; flex-wrap: wrap; gap: 12px;
+    margin: 30px 0 0;
+  }
+  .sbtn {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--blue); text-decoration: none;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    padding: 11px 18px;
+    white-space: nowrap;
+    transition: background .2s, color .2s, border-color .2s;
+  }
+  .sbtn:hover { background: var(--blue); color: var(--paper); border-color: var(--blue); }
+
+  /* Résumé download spot */
+  .resume-row {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 24px 32px; flex-wrap: wrap;
+    padding: 40px 0 8px;
+  }
+  .resume-row .col-label {
+    font-family: "IBM Plex Mono", monospace; font-size: 11px;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--ochre-deep);
+    margin-bottom: 12px;
+  }
+  .resume-row .rdesc {
+    font-family: "Newsreader", serif; font-size: 18px; line-height: 1.5;
+    color: var(--muted); max-width: 42ch; margin: 0;
+  }
+  .resume-dl {
+    flex: 0 0 auto;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--paper); text-decoration: none;
+    background: var(--ochre-deep);
+    border: 1px solid var(--ochre-deep);
+    padding: 15px 26px;
+    white-space: nowrap;
+    transition: background .2s, border-color .2s;
+  }
+  .resume-dl:hover { background: var(--blue); border-color: var(--blue); }
+
+  /* Primary email line */
+  .email-row {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 24px; flex-wrap: wrap;
+    padding: 40px 0 36px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .email-row .big {
+    font-family: "Newsreader", serif; font-weight: 400;
+    font-size: clamp(26px, 3.4vw, 40px); letter-spacing: -0.01em;
+    color: var(--blue); text-decoration: none;
+    border-bottom: 1px solid transparent; transition: border-color .2s, color .2s;
+  }
+  .email-row .big:hover { color: var(--ochre-deep); border-bottom-color: var(--ochre); }
+  .email-row .where {
+    font-family: "IBM Plex Mono", monospace; font-size: 11px;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+    text-align: right; line-height: 1.7;
+  }
+  .email-row .where .avail { color: var(--ochre-deep); }
+
+  /* Link columns */
+  .link-cols {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px;
+    padding: 40px 0 8px;
+  }
+  .link-cols .col-label {
+    font-family: "IBM Plex Mono", monospace; font-size: 11px;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--ochre-deep);
+    margin-bottom: 16px;
+  }
+  .link-cols ul { list-style: none; margin: 0; padding: 0; }
+  .link-cols li { margin-bottom: 11px; }
+  .link-cols a {
+    font-family: "IBM Plex Sans", sans-serif; font-size: 15px;
+    color: var(--ink); text-decoration: none;
+    border-bottom: 1px solid var(--rule); padding-bottom: 1px;
+    transition: border-color .2s, color .2s;
+  }
+  .link-cols a:hover { color: var(--ochre-deep); border-bottom-color: var(--ochre); }
+
+  @media (max-width: 860px) {
+    .contact-hero { grid-template-columns: 1fr; gap: 36px; }
+    .contact-portrait { max-width: 280px; }
+    .resume-row { gap: 22px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html">Amelie Brazelton<span class="dot"></span></a>
+    <ul>
+      <li><a class="navlink" href="clips.html">Writing</a></li>
+      <li><a class="navlink" href="notebook.html">Creative</a></li>
+      <li><a class="navlink" href="index.html#about">About</a></li>
+      <li><a class="navlink active" href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page">
+  <a class="crumb" href="index.html">← Back to home</a>
+
+  <header class="contact-hero">
+    <a class="tstamp ts-head" href="creative/te-amo-sempre-filha.html" style="--rot:-10deg;top:-18px;right:calc(36% - 40px)" data-shape="circle" data-ink="green" data-ring="REPÚBLICA FEDERATIVA DO BRASIL ★ ENTRADA ★ " data-lines="CURITIBA|2022|ROTARY" data-tip="read: Te amo sempre, filha"></a>
+    <a class="tstamp ts-head" href="blog/starbucks-in-seville.html" style="--rot:6deg;bottom:-34px;right:-30px" data-shape="rect" data-ink="red" data-ring="" data-lines="ESPAÑA|ENTRADA · SEVILLA|otoño '24|ESTUDIOS · UNIV. DE SEVILLA" data-tip="read: A Starbucks in Seville"></a>
+    <div>
+      <div class="eyebrow">Contact · Say hello</div>
+      <h1>Get in <em>touch.</em></h1>
+      <p class="pitch">Open to assignments, communications work, and a good conversation about coastal resilience.</p>
+      <div class="contact-actions">
+        <a class="sbtn" href="https://www.instagram.com/ami.5605/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a class="sbtn" href="https://www.linkedin.com/in/amelie-brazelton-66876a2aa/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="sbtn" href="https://www.facebook.com/amelie.brazelton/" target="_blank" rel="noopener">Facebook ↗</a>
+        <a class="sbtn" href="https://muckrack.com/amelie-brazelton-1" target="_blank" rel="noopener">Muck Rack ↗</a>
+        <a class="sbtn" href="https://substack.com/@abraze" target="_blank" rel="noopener">Substack ↗</a>
+      </div>
+    </div>
+    <figure class="contact-portrait" style="background-image:url('assets/contact-portrait.jpg')"></figure>
+  </header>
+
+  <div class="email-row">
+    <a class="big" href="mailto:amelie@brazelton.net">amelie@brazelton.net</a>
+    <div class="where">
+      <span class="avail">Available for assignment</span><br>
+      Minneapolis, MN · EN · PT
+    </div>
+  </div>
+
+  <div class="resume-row">
+    <div>
+      <div class="col-label">Résumé</div>
+      <p class="rdesc">A one-page PDF — experience, bylines, and education.</p>
+    </div>
+    <a class="resume-dl" href="assets/docs/resume.pdf" download>Download résumé ↓</a>
+  </div>
+
+  <div style="height:56px"></div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h3>Get in <em>touch.</em></h3>
+      <p class="pitch">Open to assignments, communications work, and a good conversation about coastal resilience in communities. </p>
+    </div>
+    <div>
+      <div class="col-label">Email</div>
+      <ul><li><a href="mailto:amelie@brazelton.net">amelie@brazelton.net</a></li></ul>
+      <div class="col-label" style="margin-top:24px">Press kit</div>
+      <ul><li><a href="assets/docs/resume.pdf" download>Download résumé ↓</a></li></ul>
+    </div>
+    <div>
+      <div class="col-label">Elsewhere</div>
+      <ul>
+        <li><a href="https://www.instagram.com/ami.5605/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/in/amelie-brazelton-66876a2aa/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/amelie.brazelton/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://muckrack.com/amelie-brazelton-1" target="_blank" rel="noopener">Muck Rack</a></li>
+        <li><a href="https://substack.com/@abraze" target="_blank" rel="noopener">Substack</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="col-label">On file</div>
+      <ul>
+        <li><a href="cv.html">Curriculum vitae</a></li>
+        <li><a href="clips.html">Clip index</a></li>
+        <li><a href="rates.html">Rate card</a></li>
+      </ul>
+    </div>
+    <div class="colophon">
+      <span>© Amelie Brazelton, MMXXVI</span>
+      <span>Set in Newsreader, IBM Plex &amp; Caveat · Minneapolis</span>
+    </div>
+  </div>
+</footer>
+
+<template id="__bundler_thumbnail" data-bg-color="#f2ede6">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#f2ede6"/>
+    <rect x="240" y="280" width="720" height="240" fill="none" stroke="#3d5a80" stroke-width="4"/>
+    <path d="M240 280 L600 470 L960 280" fill="none" stroke="#a17144" stroke-width="4"/>
+  </svg>
+</template>
+<script src="stamps.js"></script>
+</body>
+</html>

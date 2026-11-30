@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pitbulls — Zine — Amelie Brazelton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pages.css" />
+<link rel="stylesheet" href="page-social.css" />
+<link rel="stylesheet" href="theme-card.css" />
+<link rel="stylesheet" href="theme-site.css" />
+</head>
+<body>
+<nav class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html">Amelie Brazelton<span class="dot"></span></a>
+    <ul>
+      <li><a class="navlink" href="clips.html">Writing</a></li>
+      <li><a class="navlink" href="notebook.html">Creative</a></li>
+      <li><a class="navlink active" href="social.html">Social</a></li>
+      <li><a class="navlink" href="index.html#about">About</a></li>
+      <li><a class="navlink" href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="page" data-screen-label="Pitbulls — Zine">
+  <a class="crumb" href="social.html">← Back to Social &amp; Visual</a>
+  <div class="zine-read">
+    <header class="z-head">
+      <div class="z-kicker">Zine · Information design · Coursework</div>
+      <h1>Pitbulls: <em>Are they as dangerous as they seem?</em></h1>
+      <p class="z-desc">A fold-up mini-zine reframing a misunderstood breed — temperament, the roots of its reputation in dog fighting, breed-specific legislation, and the case for training and adoption. Made for an Information Design course, fall of 2025.</p>
+      <p class="z-note">Made as a single-sheet, eight-page mini-zine. Flip through it below — click the right page to turn forward, the left to go back.</p>
+      <div class="z-actions">
+        <a class="z-btn primary" href="assets/social/pitbull-zine.pdf" target="_blank" rel="noopener">Open original PDF ↗</a>
+        <a class="z-btn ghost" href="social.html">All projects</a>
+      </div>
+    </header>
+    <div id="zbook"></div>
+  </div>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <h3>Get in <em>touch.</em></h3>
+      <p class="pitch">Open to social, communications work, and a good conversation about why an estuary matters.</p>
+    </div>
+    <div>
+      <div class="col-label">Email</div>
+      <ul><li><a href="mailto:amelie@brazelton.net">amelie@brazelton.net</a></li></ul>
+    </div>
+    <div>
+      <div class="col-label">Elsewhere</div>
+      <ul>
+        <li><a href="https://www.instagram.com/ami.5605/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/in/amelie-brazelton-66876a2aa/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/amelie.brazelton/" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="col-label">On file</div>
+      <ul>
+        <li><a href="cv.html">Curriculum vitae</a></li>
+        <li><a href="clips.html">Clip index</a></li>
+        <li><a href="social.html">Social &amp; visual</a></li>
+      </ul>
+    </div>
+    <div class="colophon">
+      <span>© Amelie Brazelton, MMXXVI</span>
+      <span>Set in Newsreader, IBM Plex &amp; Caveat · Minneapolis</span>
+    </div>
+  </div>
+</footer>
+<script src="zine-reader.js"></script>
+<script>
+  mountZine({ mount: '#zbook', ratio: 0.7755, pages: ["assets/social/pitbull/01-p.png","assets/social/pitbull/02-p.png","assets/social/pitbull/03-p.png","assets/social/pitbull/04-p.png","assets/social/pitbull/05-p.png","assets/social/pitbull/06-p.png","assets/social/pitbull/07-p.png","assets/social/pitbull/08-p.png"] });
+</script>
+<template id="__bundler_thumbnail" data-bg-color="#f2ede6">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg"><rect width="1200" height="800" fill="#f2ede6"/><rect x="600" y="220" width="220" height="360" fill="#f5f0e5" stroke="#3d5a80" stroke-width="6"/><rect x="378" y="220" width="222" height="360" fill="#e8e0d2" stroke="#3d5a80" stroke-width="6"/><rect x="595" y="220" width="10" height="360" fill="#3d5a80"/></svg>
+</template>
+</body>
+</html>

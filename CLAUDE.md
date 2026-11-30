@@ -1,5 +1,17 @@
 # CLAUDE.md — ameliebrazelton.com
 
+## Current setup (since Nov 30, 2026): published straight from Claude Design
+Amelie chose to publish her Claude Design project directly instead of the Sanity setup.
+- The live site is the static files in `public/` (copied from the design's `project/` folder:
+  pages, css, js, and the `assets/` they reference). `src/pages` was removed; the Sanity
+  code (`src/lib`, `src/components`, `studio/`) is dormant and recoverable from git history.
+- To republish: read the Claude Design canvas, copy its pages + referenced assets into `public/`,
+  skip drafts (`uploads/`, `verify/`, backups, palette options, `design-canvas.jsx`,
+  `image-slot.js`), shrink images (≤2000px; PNGs over 200 KB → WebP, update references),
+  drop figures whose image file doesn't exist, then the shipping workflow below.
+- `vercel.json` redirects the old Sanity-era URLs (/writing, /creative, /about) to the new pages.
+- The Sanity-specific rules below apply only if the site is moved back to Sanity.
+
 ## Who you're working for
 Amelie owns this site. She is a writer and designer, not a developer.
 Explain changes in plain language. Show preview links, not diffs.

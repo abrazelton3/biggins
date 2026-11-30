@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>A Starbucks in Seville — Amelie Brazelton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css" />
+<link rel="stylesheet" href="../essay.css" />
+<link rel="stylesheet" href="../blog.css" />
+<link rel="stylesheet" href="../theme-card.css" />
+<link rel="stylesheet" href="../theme-site.css" />
+</head>
+<body class="blogpost">
+
+<nav class="top">
+  <div class="wrap">
+    <a class="mark" href="../index.html" style="text-decoration:none;color:inherit;">Amelie Brazelton<span class="dot"></span></a>
+    <ul>
+      <li><a href="../clips.html">Writing</a></li>
+      <li><a href="../notebook.html">Creative</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<article class="essay-wrap">
+  <a class="blog-back" href="../notebook.html#loose-leaves">← Loose leaves</a>
+
+  <header class="blog-head">
+    <div class="stamp"><span class="cat">Travel</span><span class="date">Nov 2024</span></div>
+    <h1>A Starbucks in Seville</h1>
+    <p class="dek">Loving a city completely, and letting myself have the gingerbread-latte homesickness anyway.</p>
+  </header>
+
+  <figure class="blog-photo">
+    <img src="../assets/seville.jpg" alt="Seville street with orange trees" data-ph="assets/seville.jpg" />
+    <figcaption>Sevilla, in my final month</figcaption>
+  </figure>
+
+  <div class="essay-body">
+    <p>The memory of my first weekend of my study abroad in Seville is blurry. It comes back to me as a strange mix of “Will I look too American if I wear this?”, fumbling speaking Spanish and accidentally sleeping until two in the afternoon. Yet, through the confusion, an excitement and hope for my semester prevailed, an experience that would ultimately live up to my study abroad dreams.</p>
+    <p>Sevilla is easily one of the most beautiful cities I have lived in. The Giralda Tower works as the center of the city, a beautiful blend of Gothic and Renaissance architecture. In typical European fashion, the streets are slim and cobblestoned, so that only the most talented Uber drivers can maneuver them. Orange trees line the sidewalks, thick with fruit, a sight that I was lucky to see in my final month there. The bright pops of color on the street are fantastic, so different from the fall leaves at home yet sparking a similar joy. Cheap glasses of wine and sangria, walks in Maria Luisa Park. As someone who was raised in the south of Minneapolis, Minnesota, being unable to see the horizon irked me. The lack of lakes was mostly made up for by the lovely parks, with beautiful tiled fountains and wire wrought benches to sit. I loved the cafes, the ease in buying a cafe con leche and a pastry. Yet, even when I was feeling my most independent, traveler self, I had my moments of rejecting the Spanish ways.</p>
+    <p>A weekly Starbucks trip to appreciate their gingerbread lattes and free Wifi grounded me to my American roots. Sometimes you can't beat the feeling of buying overpriced coffee from a chain store, that's the same everywhere you go. Even with my experience with living abroad, there are so many things to love about a good old Starbucks refresher.</p>
+    <p>As someone who has been fortunate enough to travel quite a bit for my age, each time I leave the U.S. it reminds me of how much I love being home. Travel is one of my favorite ways to spend time, and meeting new people, learning new words, tickles my brain in a way that I can't describe. It draws out a side of me that feels so genuine, so curious and so excited. I can't imagine there being a high quite as great as that. I feel in touch with myself, forced to pull on different skills and strengths that I didn't know I had before. But as much as I love it, once it's time for me to check into my flight I am ready to move on.</p>
+    <p>Any kind of high requires there to be lows to exist. The awe of travel was lost on me by mid November, when I craved normalcy and a routine that involved going to bed at 10pm instead of eating dinner at that time. Cultural differences are hard, and Spanish customs are nearly the opposite to the habits that I keep in my regular life. Late dinners and early wake up times, clubbing until seven in the morning, and the lack of protein and vegetables really got to me. In an effort to become more Spanish, gain more from my experience, I lost touch with the important things that keep me ticking. Drinking more than two cups of water a day. Exercising regularly. Getting enough sleep. By the end of my experience, I was so ready to go home to the states and enjoy a culture that normalizes carrying around thirty two ounce water bottles.</p>
+    <p>While travel is one of my favorite pastimes, I've learned to enjoy it the most in moderation. I am incredibly grateful for the perspective my experience in Spain gave me, and the appreciation for my ten PM bedtimes. Travel is wonderful because you can have these life changing experiences and bring them back to the place that you love most. I hope for everyone that that place is home.</p>
+    <div class="essay-end">
+      <div class="sig">Amelie</div>
+      <div class="meta">Seville, Spain</div>
+    </div>
+  </div>
+
+  <nav class="essay-nav">
+    <a class="prev" href="../notebook.html#loose-leaves">
+      <span class="lbl">Return</span>
+      <span class="ttl">Loose leaves</span>
+    </a>
+  </nav>
+</article>
+
+<script>
+document.querySelectorAll('img[data-ph]').forEach(function(im){
+  function fail(){ var d=document.createElement('div'); d.className='img-ph'; d.textContent=im.getAttribute('data-ph'); if(im.parentNode){ im.parentNode.replaceChild(d,im); } }
+  im.addEventListener('error', fail);
+  if (im.complete && im.naturalWidth === 0) fail();
+});
+</script>
+</body>
+</html>

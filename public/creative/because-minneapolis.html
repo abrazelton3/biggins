@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Because, Minneapolis — Amelie Brazelton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css" />
+<link rel="stylesheet" href="../essay.css" />
+<link rel="stylesheet" href="../blog.css" />
+<link rel="stylesheet" href="../theme-card.css" />
+<link rel="stylesheet" href="../theme-site.css" />
+<style>
+  .litany p { margin-bottom: 0.72em; }
+  .ed-note {
+    margin: 0 0 1.3em;
+    padding: 14px 20px;
+    border-left: 3px solid var(--ochre);
+    background: color-mix(in oklab, var(--ochre) 7%, var(--paper));
+    font-style: italic;
+    font-size: 18px;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body class="essay">
+
+<nav class="top">
+  <div class="wrap">
+    <a class="mark" href="../index.html" style="text-decoration:none;color:inherit;">Amelie Brazelton<span class="dot"></span></a>
+    <ul>
+      <li><a href="../clips.html">Writing</a></li>
+      <li><a href="../notebook.html">Creative</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<article class="essay-wrap">
+  <a class="essay-back" href="../notebook.html">← The notebook</a>
+
+  <header class="essay-head">
+    <div class="cat">Creative Nonfiction</div>
+    <h1>Because, Minneapolis</h1>
+    <p class="dek">A litany for a home city — written in the spring of 2020, and offered again now.</p>
+    <div class="byline">
+      <span class="name">Amelie Brazelton</span>
+      <span class="dot">·</span>
+      <span>Minneapolis, MN</span>
+      <span class="dot">·</span>
+      <span>3 min read</span>
+    </div>
+  </header>
+
+  <figure class="essay-hero">
+    <img src="../assets/because-minneapolis.jpg" alt="Minneapolis" data-ph="assets/because-minneapolis.jpg" />
+    <figcaption>Minneapolis · Photo · <a href="https://www.foxnews.com/us/left-wing-groups-mobilize-protests-after-fatal-ice-shooting-minneapolis-more-top-headlines" target="_blank" rel="noopener" style="color:inherit;">Fox News</a></figcaption>
+  </figure>
+
+  <div class="essay-body">
+    <p class="ed-note">With everything happening in my home city, Minneapolis, I wanted to share this piece I wrote last winter. While what's happening is scary and terrifying, I have never felt prouder of my neighborhood and the community there. Today's events echo the riots from a few years ago, demonstrating the resilience and strength of this Midwestern city. In memory of that time, and those who continue to fight for what is right, give it a read.</p>
+
+    <div class="litany">
+      <p><span class="dropcap">B</span>ecause helicopters hummed above my house for weeks, droning in and out as the daylight passed and curfew began.</p>
+      <p>Because group chats turned hostile if you didn't post the right hashtags or captions with the black square.</p>
+      <p>Because my city became the center of global news, spreading images of burned down police stations that didn't look like where I grew up at all.</p>
+      <p>Because the video spread like wildfire through phones until all I could hear was “I can't breathe,” a sound that echoed through the disease ridden state.</p>
+      <p>Because my liberal neighbors now owned shotguns and seats for their porch, and shifted in and out of consciousness late at night while awaiting the looters.</p>
+      <p>Because the smoke faded and people started buying milk for cereal instead of tear gas.</p>
+      <p>Because when the businesses reopened, the locals cautiously returned with their wallets full and ready to rebuild.</p>
+      <p>Because in college when I said where I was from, people's eyes widened and I could see the images and thoughts flashing through their minds.</p>
+      <p>Because George Floyd wasn't the first in my city, and he wasn't the last.</p>
+      <p>Because a change had to start somewhere, so why not here?</p>
+    </div>
+    <div class="essay-end">
+      <div class="sig">Amelie</div>
+      <div class="meta">Minneapolis, MN · Spring 2020</div>
+    </div>
+  </div>
+
+  <nav class="essay-nav">
+    <a class="prev" href="../notebook.html">
+      <span class="lbl">Return</span>
+      <span class="ttl">The notebook</span>
+    </a>
+  </nav>
+</article>
+
+<script>
+document.querySelectorAll('img[data-ph]').forEach(function(im){
+  function fail(){ var d=document.createElement('div'); d.className='img-ph'; d.textContent=im.getAttribute('data-ph'); if(im.parentNode){ im.parentNode.replaceChild(d,im); } }
+  im.addEventListener('error', fail);
+  if (im.complete && im.naturalWidth === 0) fail();
+});
+</script>
+</body>
+</html>

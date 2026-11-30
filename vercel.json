@@ -1,0 +1,12 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/writing", "destination": "/clips", "permanent": true },
+    { "source": "/creative", "destination": "/notebook", "permanent": true },
+    { "source": "/creative/nine-innings", "destination": "/notebook", "permanent": true },
+    { "source": "/creative/becoming-witch", "destination": "/notebook", "permanent": true },
+    { "source": "/creative/returning-mfa", "destination": "/notebook", "permanent": true },
+    { "source": "/about", "destination": "/#about", "permanent": true }
+  ]
+}
